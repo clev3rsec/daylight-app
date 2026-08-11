@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Daylight: a daily planner that budgets your 24 hours</title>
+  <meta name="description" content="Daylight is a calm daily planner built on one idea: your day is a budget of 24 hours. Plan them, then count down against your plan, narrated by a kind companion. Private, on-device, no ads." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0c0e16;
+      --surface: #161925;
+      --line: #292f44;
+      --ink: #eef0f7;
+      --ink2: #b7bfd6;
+      --muted: #828aa3;
+      --accent: #8ea2e8;
+      --coral: #e98a6a;
+      --display: "Sora", system-ui, "Segoe UI", sans-serif;
+      --body: "Inter", system-ui, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--body);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 0 22px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Hero */
+    .hero { text-align: center; padding: 72px 0 40px; }
+    .sky {
+      width: 100%; max-width: 460px; height: 168px; margin: 0 auto 34px;
+      border-radius: 22px; border: 1px solid var(--line); overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.45);
+    }
+    .brand {
+      font-family: var(--display); font-weight: 700; letter-spacing: -0.02em;
+      font-size: clamp(38px, 8vw, 60px);
+    }
+    .tagline { color: var(--ink2); font-size: clamp(16px, 3.4vw, 20px); margin: 14px auto 0; max-width: 30ch; }
+    .soon {
+      display: inline-block; margin-top: 26px; font-family: var(--body); font-weight: 600;
+      font-size: 13px; letter-spacing: 0.06em; color: var(--accent);
+      border: 1px solid rgba(142,162,232,0.35); background: rgba(142,162,232,0.10);
+      border-radius: 999px; padding: 8px 16px;
+    }
+
+    /* Sections */
+    section { padding: 40px 0; border-top: 1px solid #1b2030; }
+    h2 { font-family: var(--display); font-weight: 650; font-size: 22px; letter-spacing: -0.01em; margin-bottom: 8px; }
+    .lead { color: var(--ink2); max-width: 60ch; }
+    .features { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 28px; margin-top: 22px; }
+    @media (max-width: 620px) { .features { grid-template-columns: 1fr; } }
+    .feat h3 { font-family: var(--display); font-weight: 600; font-size: 15.5px; margin-bottom: 3px; }
+    .feat h3 .dot { color: var(--coral); }
+    .feat p { color: var(--muted); font-size: 14px; }
+
+    .private { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 24px; margin-top: 8px; }
+    .private p { color: var(--ink2); }
+
+    footer { padding: 40px 0 64px; border-top: 1px solid #1b2030; color: var(--muted); font-size: 14px; }
+    footer .row { display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: center; }
+    footer .sep { color: #333a52; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="hero">
+      <div class="sky" aria-hidden="true">
+        <svg width="100%" height="100%" viewBox="0 0 460 168" preserveAspectRatio="none" role="img">
+          <defs>
+            <linearGradient id="skyg" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#20305c" />
+              <stop offset="1" stop-color="#3a3f74" />
+            </linearGradient>
+            <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0" stop-color="#ff9e7a" stop-opacity="0.55" />
+              <stop offset="1" stop-color="#ff9e7a" stop-opacity="0" />
+            </radialGradient>
+            <radialGradient id="sunCore" cx="38%" cy="34%" r="72%">
+              <stop offset="0" stop-color="#fff3ec" />
+              <stop offset="1" stop-color="#e98a6a" />
+            </radialGradient>
+          </defs>
+          <rect width="460" height="168" fill="url(#skyg)" />
+          <circle cx="70" cy="30" r="1.3" fill="#fff" opacity="0.7" />
+          <circle cx="130" cy="20" r="1.5" fill="#fff" opacity="0.6" />
+          <circle cx="360" cy="26" r="1.2" fill="#fff" opacity="0.6" />
+          <path d="M20 150 C 120 40, 340 40, 440 150" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="4" stroke-linecap="round" />
+          <path d="M20 150 C 90 70, 180 48, 250 46" fill="none" stroke="rgba(255,255,255,0.9)" stroke-width="4" stroke-linecap="round" opacity="0.85" />
+          <circle cx="250" cy="46" r="26" fill="url(#sunGlow)" />
+          <circle cx="250" cy="46" r="11" fill="url(#sunCore)" />
+        </svg>
+      </div>
+      <h1 class="brand">Daylight</h1>
+      <p class="tagline">Budget your 24 hours, and spend them on purpose.</p>
+      <span class="soon">Coming soon to Google Play</span>
+    </div>
+
+    <section>
+      <h2>A day is a budget of hours</h2>
+      <p class="lead">
+        Daylight is a calm daily planner built on one simple idea: your day is a budget of 24 hours.
+        Decide how you want to spend them across the things that matter, then watch the day count down
+        against your plan, gently narrated by a kind companion. No endless to-do lists that only grow.
+        No guilt. Just an honest picture of your time.
+      </p>
+    </section>
+
+    <section>
+      <h2>What you get</h2>
+      <div class="features">
+        <div class="feat"><h3><span class="dot">&bull;</span> Budget of hours</h3><p>Plan your 24 hours across your own categories and see your free time at a glance.</p></div>
+        <div class="feat"><h3><span class="dot">&bull;</span> A living sky</h3><p>A contained, time-aware sky and day arc that quietly marks where you are in the day.</p></div>
+        <div class="feat"><h3><span class="dot">&bull;</span> A kind companion</h3><p>Warm check-ins and gentle suggestions for an open window, never nagging.</p></div>
+        <div class="feat"><h3><span class="dot">&bull;</span> To-dos with reminders</h3><p>Jot a thought, give it a time, and get an on-time nudge with Done and Snooze in the notification.</p></div>
+        <div class="feat"><h3><span class="dot">&bull;</span> Calendar and streaks</h3><p>Look back on any day, keep gentle streaks, and see a soft recap of how it went.</p></div>
+        <div class="feat"><h3><span class="dot">&bull;</span> Focus sessions</h3><p>Start an activity like a track, with an optional Deep Focus mode that quiets interruptions.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Private by design</h2>
+      <div class="private">
+        <p>
+          Everything you plan stays on your device. Daylight has no Daylight account, no ads, and no
+          analytics or trackers. The only things that ever leave your phone are optional and off until you
+          turn them on: the weather sky, and, on Pro, connecting your own Google Calendar or Spotify. Read
+          the full <a href="privacy-policy.html">privacy policy</a>.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <div class="row">
+        <span>Daylight</span>
+        <span class="sep">/</span>
+        <a href="privacy-policy.html">Privacy policy</a>
+        <span class="sep">/</span>
+        <a href="mailto:clev3rsec@gmail.com">clev3rsec@gmail.com</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>

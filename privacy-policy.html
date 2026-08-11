@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Daylight — Privacy Policy</title>
+    <title>Daylight Privacy Policy</title>
     <style>
       :root {
         --bg: #0c0e16;
@@ -50,13 +50,14 @@
     <div class="wrap">
       <header>
         <h1>Privacy Policy</h1>
-        <p class="meta">Daylight &middot; Last updated 1 August 2026</p>
+        <p class="meta">Daylight, last updated 11 August 2026</p>
       </header>
 
       <p class="lead">
-        Daylight is a personal daily planner that runs entirely on your device. It has no accounts and no logins, and
-        it does not collect, sell, or share your personal data. The only time anything leaves your phone is the
-        optional weather feature, described below.
+        Daylight is a personal daily planner that runs on your device. It has no Daylight account and no Daylight
+        server, and it does not collect, sell, or share your personal data. Your plans stay on your phone. A few
+        optional features reach outside services only when you turn them on: weather, Google Calendar, and Spotify.
+        Each is described below.
       </p>
 
       <h2>Who this applies to</h2>
@@ -72,18 +73,55 @@
         settings (including whether you have unlocked the paid "Pro" features). We do not have a server, we never
         receive this information, and it is not linked to any identity.
       </p>
-
-      <h2>The one exception: optional weather</h2>
       <p>
-        If you turn on the weather sky in Settings and type a city, the app sends that city's approximate coordinates to
-        <a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a> (a third-party weather service) to fetch current
-        conditions for that place. This is used only to tint the in-app sky.
+        For the optional integrations, a few extra things are kept on your device: calendar events you import, the
+        Spotify playlist you assign to an activity, and the secure sign-in tokens for those services (held in your
+        device's secure keystore). Disconnecting an integration removes its token and related data from your device.
+      </p>
+
+      <h2>Optional feature: Weather</h2>
+      <p>
+        If you turn on the weather sky in Settings and type a city, the app looks up that city with
+        <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap</a> and sends its approximate
+        coordinates to <a href="https://api.met.no/" rel="noopener">MET Norway</a> (a third-party weather service) to
+        fetch current conditions for that place. This is used only to tint the in-app sky.
       </p>
       <ul>
-        <li>No account, name, email, device ID, or precise/GPS location is sent — only the coordinates of the city you typed.</li>
+        <li>No account, name, email, device ID, or precise/GPS location is sent, only the coordinates of the city you typed.</li>
         <li>The response is used to show the weather and cached briefly on your device; we do not store it anywhere else.</li>
         <li>This feature is off until you enable it, and you can turn it off at any time in Settings.</li>
-        <li>Open-Meteo's own handling of requests is governed by their privacy terms, linked above.</li>
+        <li>Weather data is from MET Norway (CC BY 4.0) and city search from OpenStreetMap; each service's own handling of requests is governed by its terms, linked above.</li>
+      </ul>
+
+      <h2>Optional feature: Google Calendar (Pro)</h2>
+      <p>
+        If you connect Google Calendar, Daylight asks for <strong>read-only</strong> access to your calendar events
+        (the <code>calendar.events.readonly</code> scope) so it can show them next to your daily plan.
+      </p>
+      <ul>
+        <li>Daylight only reads your events. It never creates, edits, moves, or deletes anything in your calendar.</li>
+        <li>Your events are processed and stored on your device only. They are not sent to any Daylight server (there is none) and are not shared with anyone.</li>
+        <li>The sign-in token is held in your device's secure keystore and is sent only to Google.</li>
+        <li>Google user data is never used for advertising and is never read by any person.</li>
+        <li>Disconnecting Google in the app deletes the stored token, revokes the grant, and removes the imported events from your device.</li>
+      </ul>
+      <p>
+        Daylight's use and transfer of information received from Google APIs to any other app will adhere to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services
+        User Data Policy</a>, including the Limited Use requirements.
+      </p>
+
+      <h2>Optional feature: Spotify (Pro)</h2>
+      <p>
+        If you connect Spotify, Daylight uses the Spotify Web API to read your <strong>playlist names</strong> (so you
+        can assign a playlist to an activity) and to control playback on your own active Spotify device (play, pause,
+        skip) when you start or stop that activity.
+      </p>
+      <ul>
+        <li>The sign-in token is held in your device's secure keystore and is sent only to Spotify.</li>
+        <li>The playlist name and identifier you assign are stored on your device.</li>
+        <li>Daylight has no Spotify-related server and does not share this information.</li>
+        <li>Disconnecting Spotify removes the stored token and your saved playlist assignments. Controlling playback needs a Spotify Premium account.</li>
       </ul>
 
       <h2>Backups you create</h2>
@@ -94,19 +132,20 @@
       </p>
 
       <h2>Notifications and permissions</h2>
-      <p>The app may ask for permissions that power on-device features only:</p>
+      <p>The app may ask for permissions that power its features:</p>
       <ul>
-        <li><strong>Notifications</strong> and <strong>exact alarms</strong> — to deliver the reminders and check-ins you set, on time.</li>
-        <li><strong>Do Not Disturb access</strong> — so an optional focus session can silence interruptions while it runs.</li>
-        <li><strong>Modify audio settings</strong> — for the optional ambient soundscapes.</li>
+        <li><strong>Internet access</strong>, used only for the optional weather sky and the optional Google Calendar and Spotify connections.</li>
+        <li><strong>Notifications</strong> and <strong>exact alarms</strong>, to deliver the reminders and check-ins you set, on time.</li>
+        <li><strong>Do Not Disturb access</strong>, so an optional focus session can silence interruptions while it runs.</li>
+        <li><strong>Modify audio settings</strong>, for the optional ambient soundscapes.</li>
       </ul>
-      <p>All notification scheduling happens locally on your device. None of these permissions send data off your phone.</p>
+      <p>All notification scheduling happens locally on your device.</p>
 
       <h2>What we do not do</h2>
       <ul>
         <li>No advertising and no ad networks.</li>
         <li>No analytics, tracking, or crash-reporting SDKs.</li>
-        <li>No accounts, sign-in, or cloud sync.</li>
+        <li>No Daylight account and no cloud sync (your data is never uploaded to us).</li>
         <li>No selling or sharing of personal data with third parties.</li>
       </ul>
 
@@ -136,7 +175,7 @@
       </p>
 
       <footer>
-        Daylight — a daily hour-budget planner. This policy describes the app's behavior as of the date above.
+        Daylight, a daily hour-budget planner. This policy describes the app's behavior as of the date above.
       </footer>
     </div>
   </body>
